@@ -3,7 +3,7 @@
 Project Overview
 An interactive Sales Analytics Dashboard developed using Python, Streamlit, Pandas and Plotly.
 
-Demo : http://10.47.245.175:8502
+Demo : http://192.168.34.204:8501
 
  Features
 - Total Sales, Profit, Orders and Customers KPI cards
